@@ -79,7 +79,7 @@ void Radio::open(int fd) {
   auto rx = std::make_unique<wsdr::Receiver>(log);
   wsdr::RxSettings s;
   s.freq = 5769e6;
-  s.rate_sel = 1;  // 40 MS/s
+  s.rate_sel = 2;  // 20 MS/s
   s.wide = true;
   s.agc = true;  // (the first tune sets the gain the system it is for wants)
 #ifndef __EMSCRIPTEN__  // (WebUSB reads are queued from JavaScript; not tried there)
